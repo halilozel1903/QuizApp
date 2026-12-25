@@ -9,6 +9,11 @@ class ViewController: UIViewController {
     private var quiz = Quiz(questions: QuestionBank.questions)
     private let feedbackLabel = UILabel()
 
+    /// The width that the storyboard gives the progress bar.
+    private var progressWidth: NSLayoutConstraint? {
+        progressBar.constraints.first { $0.firstAttribute == .width }
+    }
+
     override var preferredStatusBarStyle: UIStatusBarStyle { .lightContent }
 
     override func viewDidLoad() {
@@ -40,7 +45,7 @@ class ViewController: UIViewController {
 
     private func updateProgressBar() {
         let step = min(quiz.index + 1, quiz.questions.count)
-        progressBar.frame.size.width = view.bounds.width * CGFloat(step) / CGFloat(quiz.questions.count)
+        progressWidth?.constant = view.bounds.width * CGFloat(step) / CGFloat(quiz.questions.count)
     }
 
     private func showResult() {
