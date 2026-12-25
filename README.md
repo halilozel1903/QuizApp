@@ -4,7 +4,9 @@
 
 A true or false quiz for iPhone and iPad, written in Swift with UIKit. Thirteen statements, a score, a progress bar and a result at the end.
 
-<!-- shots -->
+| A question | After a right answer | Result |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/question.png" width="220" alt="A question"> | <img src="docs/screenshots/correct.png" width="220" alt="After a right answer"> | <img src="docs/screenshots/result.png" width="220" alt="Result"> |
 
 ## How it works
 
